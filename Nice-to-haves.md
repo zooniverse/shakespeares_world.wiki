@@ -1,1 +1,8 @@
-These are the functions that so far have been identified as optional or enhancements to the core tasks of project.
+**These are the functions that so far have been identified as optional or enhancements to the core tasks of project.**
+
+1. _Motivational feedback_. Penguin watch style: e.g. 'Great, you've transcribed 20 words! Do you want to continue or move on?'
+
+2. _Pointer to different features in the subject_. E.g. 'You've transcribed 5 words! Are there any unusual features on the subject?'. If yes, move to hypertext marking tool.
+
+3. Possible new spelling variant alert.
+
