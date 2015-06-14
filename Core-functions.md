@@ -7,6 +7,6 @@
 
 2. _Transcription dialog_. Very much like annoTate's. Includes: TEI tags (insertion, deletion, illegible, unsure, foreign language?), discard/save buttons.
 
-3. _Cheat sheet_. It reproduces all the main abbreviations on a keyboard-style arrangement. Abbreviations are sorted from more to less common. Photographic examples are shown on hovering over each abbreviation. On clicking on an abbreviation, the corresponding text is sent to input box of the transcription dialog.
+3. _Cheat sheet_. It reproduces all the main abbreviations on a keyboard-style arrangement. Abbreviations are sorted from more to less common. Photographic examples are shown on hovering over each abbreviation. On clicking on an abbreviation, the corresponding text is sent to input box of the transcription dialog. If the transcription dialog is not open the clicking should be disabled.
 
-4. _Whole subject thumbnail_. This shows the whole document and the place the user is currently zooming into.
+4. _Whole subject thumbnail_. This helps the user to keep track of the context. It shows the whole subject and the area the user is currently zooming into is highlighted.
