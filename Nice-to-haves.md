@@ -1,4 +1,4 @@
-**These are the functions that so far have been identified as optional or enhancements to the core tasks of project.**
+**These are the functions that so far have been identified as optional or enhancements to the core tasks of project, i.e. not necessarily to be included in the beta**
 
 1. _Motivational feedback_. Penguin watch style: e.g. 'Great, you've transcribed 20 words! Do you want to continue or move on?'
 
