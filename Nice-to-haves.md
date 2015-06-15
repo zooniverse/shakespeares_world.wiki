@@ -4,5 +4,5 @@
 
 2. _Pointer to different features in the subject_. E.g. 'You've transcribed 5 words! Are there any unusual features on the subject?'. If yes, move to hypertext marking tool.
 
-3. Possible new spelling variant alert.
+3. Possible new spelling variant alert. VARG developers would be happy to work together on this. There is a Java API that could be used, but it still needs hosting (AWS?).
 
