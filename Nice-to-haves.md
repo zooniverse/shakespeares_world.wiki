@@ -6,5 +6,5 @@
 
 3. _Possible new spelling variant alert_. VARG developers would be happy to work together on this. There is a Java API that could be used, but it still needs hosting (AWS?).
 
-4. _Hide existing marks_ to facilitate the use of marking tool. This would be very helpful in very dense subjects.
+4. _Hide existing marks_ to facilitate the use of marking tool. E.g. hold shift key down while marking a word. This would be very helpful in very dense subjects.
 
