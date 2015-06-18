@@ -9,7 +9,7 @@
 
 2. **Transcription dialog**. Very much like annoTate's. Includes: TEI tags (insertion, deletion, illegible, unsure, foreign language?), discard/save buttons.
 
-3. **"Next subject" button**. Takes the user to the next subject to transcribe. On clicking the button a dialog is shown asking the user "Have you transcribed everything?". Regardless of the answer the user will see the next subject.
+3. **"Next subject" button**. Takes the user to the next subject to transcribe. On clicking the button a dialog is shown asking the user "Have you transcribed everything?". Regardless of the answer the user will see the next subject. See #8.
 
 4. **Cheat sheet**. It reproduces all the main abbreviations on a keyboard-style arrangement. Abbreviations are sorted from more to less common. Photographic examples are shown on hovering over each abbreviation. On clicking on an abbreviation, the corresponding text is sent to input box of the transcription dialog. If the transcription dialog is not open the clicking should be disabled.
 
