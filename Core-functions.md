@@ -1,5 +1,7 @@
 **These are the functions that so far have been identified as essential to the project.**
+
 ***
+
 1. **Marking tools**. Two tools will be available: one for marking text and one for marking any feature that doesn't belong to the main body of text, e.g. marginalia, drawings/images, booksellers/library marks. 
   1. _Text marking tool_: the tool allows to drop a range-bar over a line of text and to add range to mark individual words. _Visually_, [Elessar](http://blog.153.io/Elessar/) looks like what we want. 
   2. _Feature marking tool_: This allows to draw a box around extra-text features. For marginalia, we want the ability to transcribe as well as marking the area as separate from the main body.
