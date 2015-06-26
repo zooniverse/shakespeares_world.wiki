@@ -13,4 +13,4 @@
 
 4. **Abbreviations keypad**. It reproduces all the main abbreviations on a keyboard-style arrangement. Abbreviations are sorted from more to less common. Photographic examples are shown on hovering over each abbreviation. On clicking on an abbreviation, the corresponding text is sent to input box of the transcription dialog. If the transcription dialog is not open the clicking should be disabled. See issue [#14](https://github.com/zooniverse/shakespeares_world/issues/14).
 
-5. **Whole subject thumbnail**. This helps the user to keep track of the context. It shows the whole subject and the area the user is currently zooming into is highlighted.
+5. **Whole subject thumbnail**. This helps the user to keep track of the context. It shows the whole subject and the area the user is currently zooming into is highlighted. See issue [#15](https://github.com/zooniverse/shakespeares_world/issues/15).
