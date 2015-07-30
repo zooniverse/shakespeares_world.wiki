@@ -10,3 +10,4 @@
 
 5. **Hide existing marks** to facilitate the use of marking tool. E.g. hold shift key down while marking a word. This would be very helpful in very dense subjects.
 
+6. **TEI markup** we will use a small subset of TEI, but will try to keep the code spit out by keyboard buttons for brevigraphs etc the same as Dromio (Folger palaeopgraphy tool). See TEI schema: http://www.textcreationpartnership.org/docs/
