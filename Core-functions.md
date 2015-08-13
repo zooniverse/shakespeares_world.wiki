@@ -3,7 +3,7 @@
 ***
 
 1. **Marking tools**. Two tools will be available: one for marking text and one for marking any feature that doesn't belong to the main body of text, e.g. marginalia, drawings/images, booksellers/library marks. 
-  1. _Text marking tool_: the tool allows to drop a range-bar over a line of text and to add range to mark individual words. _Visually_, [Elessar](http://blog.153.io/Elessar/) looks like what we want. 
+  1. _Text marking tool_ 
   2. _Feature marking tool_: This allows to draw a box around extra-text features. For marginalia, we want the ability to transcribe as well as marking the area as separate from the main body. See issue [#9](https://github.com/zooniverse/shakespeares_world/issues/9).
   3. _Feature drop-down_: On selecting the feature marking tool, the user will be able to select the appropriate element, e.g. 'pointing hand'. This will trigger the appropriate workflow, e.g. if 'pointing hand', draw a box and add keyword(s) and _don't_ transcribe. 
 
