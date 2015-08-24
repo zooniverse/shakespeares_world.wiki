@@ -1,6 +1,6 @@
 **Views**
 
-1. Home: Something Shakespeare themed! We want people to get into the spirit of the project here, but not to be intimidated by the difficult material. This is the general layout idea we have in mind. [Select genre view](https://wireframe.cc/TT5Pvc) The home page should have a navigation banner on the top, and then the normal Zoo banner at the bottom. It should also allow people to select a genre to work on. If they click start transcribing they'll go directly to page 3 (as described below). If they select a genre they'll go to page 2. 
+1. Home: Something Shakespeare themed! We want people to get into the spirit of the project here, but not to be intimidated by the difficult material. [This is the general layout idea we have in mind](https://wireframe.cc/TT5Pvc). The home page should have a navigation banner on the top, and then the normal Zoo banner at the bottom. It should also allow people to select a genre to work on. If they click start transcribing they'll go directly to page 3 (as described below). If they select a genre they'll go to page 2. 
 
 2. Once they've clicked on a genre, they'll go to another page that lists all of the manuscripts within that genre, and gives a thumbnail for each and shows percentage complete so far. Once they select a manuscript they'll go to the transcription interface.
 
