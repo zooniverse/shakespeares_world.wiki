@@ -4,9 +4,12 @@
 
 2. Once they've clicked on a genre, they'll go to another page that lists all of the manuscripts within that genre, and gives a thumbnail for each and shows percentage complete so far. Once they select a manuscript they'll go to the transcription interface.
 
-3. Transcribe: The transcription interface needs to allow people to focus on the page to be transcribed, while also making room for the keyboard (preferably on the right hand side). At the moment we have the image manipulation tools across the top in order to have an image carousel/viewer on the left, as in ANZACs and the new old weather Whaling logs. 
+3. Transcribe: The transcription interface needs to allow people to focus on the page to be transcribed, while also making room for the keyboard. This should now appear in the position that Simone has it on http://preview.zooniverse.org/folgerdemo/#/transcribe. In addition to the zoom buttons this page should also have a 'view original' button like those in AnnoTate and Science Gossip (usually just a dogeared page icon).
 
 4. Work Completed page: When someone has transcribed a page or part of a page, they will be able to click a 'pdf' button to see their work for printing or saving. 
+
+5. Cribsheet: this is a toggled screen/banner running along the right hand side of the page where people can collect snippets of letters and so on that they then store in their user profile to serve as a reminder/prompt about what certain letters look like. Roger mocked one up for Tate once upon a time, which I can email over to you, Jordan.
+
 
 Other stuff: 
 
